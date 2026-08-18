@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ledger Tasks — Pair Version</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="board">
+      <header class="masthead"><a href="../" class="brand" aria-label="Return to comparison"><span class="mark"><i></i><i></i><i></i><b></b></span><span>LEDGER / TASKS</span></a><p>PERSONAL WORKBOARD · <time id="today"></time></p></header>
+      <section class="title-block"><p class="label">CURRENT QUEUE</p><h1>Make the next<br /><em>change</em> easy to find.</h1><p>Three actions. One clearly owned task list.</p></section>
+      <section class="workboard" aria-label="Task workboard">
+        <div class="task-column"><form id="taskForm" class="composer"><label for="taskTitle">NEW TASK</label><div><input id="taskTitle" name="taskTitle" maxlength="80" autocomplete="off" placeholder="Write the next useful thing" /><button type="submit">Add <span>↵</span></button></div></form><div class="list-header"><p id="listMeta">TASKS / 00</p><div id="filters" class="filters" role="tablist" aria-label="Task filter"><button type="button" class="active" data-filter="all">ALL</button><button type="button" data-filter="active">ACTIVE</button><button type="button" data-filter="completed">COMPLETED</button></div></div><ol id="taskList" class="task-list" aria-live="polite"></ol><section id="emptyState" class="empty" hidden><b>NO ENTRIES UNDER THIS RULE.</b><p>Choose another filter or add a task above.</p></section></div>
+        <aside class="rail"><div class="rail-card"><p class="label">STATUS</p><strong id="statusNumber">0</strong><p id="statusLabel">active entries</p></div><div class="rail-card note"><p class="label">WORKING RULE</p><blockquote>“Keep the state small enough that you can point to it.”</blockquote></div><div class="rail-card"><p class="label">COMPLETION</p><div class="meter"><span id="meterFill"></span></div><p id="completionLabel">0% resolved</p></div></aside>
+      </section>
+    </main>
+    <template id="taskRow"><li class="task-row"><span class="row-number"></span><button class="task-toggle" type="button"><span class="box" aria-hidden="true">✓</span><span class="task-text"></span></button><button class="remove" type="button" aria-label="Remove task">Remove</button></li></template>
+    <script src="./script.js"></script>
+  </body>
+</html>
+

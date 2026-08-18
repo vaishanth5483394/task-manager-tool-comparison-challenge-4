@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pulse Tasks — Vibe Version</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="../">pulse<span>•</span></a>
+        <div class="profile" aria-label="Workspace profile"><span>JM</span><div><b>My workspace</b><small>Personal</small></div></div>
+      </header>
+      <section class="hero">
+        <div><p class="eyebrow">MONDAY, OCTOBER 14</p><h1>Make space<br />for what matters.</h1><p class="subtitle">A calm place to keep the next thing in view.</p></div>
+        <div class="hero-orb" aria-hidden="true"><i></i><i></i><i></i></div>
+      </section>
+      <section class="workspace">
+        <div class="task-panel">
+          <div class="panel-heading"><div><p class="eyebrow">YOUR LIST</p><h2>Today’s tasks</h2></div><span id="taskCount">0 tasks</span></div>
+          <form id="taskForm" class="new-task"><input id="taskInput" aria-label="New task title" type="text" placeholder="What needs your attention?" maxlength="80" autocomplete="off" /><button type="submit" aria-label="Add task">+</button></form>
+          <div id="filterButtons" class="filters" role="tablist" aria-label="Task filters"><button class="active" type="button" data-filter="all">All</button><button type="button" data-filter="active">Active</button><button type="button" data-filter="completed">Completed</button></div>
+          <ul id="taskList" class="task-list" aria-live="polite"></ul>
+          <div id="emptyState" class="empty-state" hidden><span>✦</span><strong>No tasks here</strong><p>Try a different filter or add a new task.</p></div>
+        </div>
+        <aside class="focus-card"><p class="eyebrow">ON DECK</p><h2>Small steps,<br />clear mind.</h2><div class="progress-ring"><span id="completePercent">0%</span></div><p id="progressCopy">Add a task to begin your list.</p><div class="dots"><i></i><i></i><i></i><i></i></div></aside>
+      </section>
+    </main>
+    <template id="taskTemplate"><li class="task-item"><button class="toggle" type="button" aria-label="Mark task complete"><span>✓</span></button><span class="task-title"></span><button class="delete" type="button" aria-label="Delete task">×</button></li></template>
+    <script src="./script.js"></script>
+  </body>
+</html>
+
